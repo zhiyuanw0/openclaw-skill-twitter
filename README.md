@@ -22,7 +22,7 @@ git clone https://github.com/zhiyuanw0/openclaw-skill-twitter.git twitter
 2. Install dependencies:
 
 ```bash
-pip3 install tweepy
+pip3 install -r twitter/requirements.txt
 ```
 
 3. Set your Twitter API bearer token in `~/.openclaw/.env`:
