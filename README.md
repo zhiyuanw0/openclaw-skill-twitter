@@ -50,6 +50,16 @@ Once installed, just ask your OpenClaw agent to search Twitter:
 
 The agent will use the skill automatically.
 
+## When You Need More X/Twitter Automation
+
+This skill is focused on bearer-token tweet search and recent user tweets. If an OpenClaw workflow also needs approval-gated posts or replies, follower export, user lookup, media upload or download, direct messages, monitors, webhooks, or giveaway draws, install [TweetClaw](https://github.com/Xquik-dev/tweetclaw) as a separate OpenClaw plugin:
+
+```bash
+openclaw plugins install @xquik/tweetclaw
+```
+
+Keep this skill's `TWITTER_BEARER_TOKEN` separate from TweetClaw's Xquik API key.
+
 ## Scripts
 
 ### Search tweets
